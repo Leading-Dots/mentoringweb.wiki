@@ -1,1 +1,0 @@
-Meeting link will be provided by the mentor, when he schedules or accepts a meeting
